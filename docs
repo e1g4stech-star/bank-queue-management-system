@@ -1,0 +1,17 @@
+bank-queue-management-system
+
+docs
+│
+├── api
+├── erd
+├── srs
+├── uml
+└── manual
+
+backend
+
+database
+
+deployment
+
+docker
